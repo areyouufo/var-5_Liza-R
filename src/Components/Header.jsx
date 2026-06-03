@@ -1,5 +1,4 @@
 import "./Header.css"
-import { ReactComponent as SearchIcon } from "./icons/search.svg"
 
 function Header() {
     const categories = [
@@ -25,7 +24,7 @@ function Header() {
             <div className="tabs">
                 <input className="search" type="search" placeholder="Search a furniture" />
                 <button className="search-btn">
-                    <SearchIcon />
+                    <img src='./public/img/search-icon.svg' alt="Search" />
                 </button>
                 <ul className="categories">
                     {categories.map(category => (
