@@ -1,9 +1,9 @@
-.header{
-  display: flex;
-  flex-direction: row;
-  text-align: center;
-  gap: 45px;
-  margin-bottom: 50px;
+.header {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 45px;
+    margin-bottom: 50px;
 }
 
 .header h1 {
@@ -14,34 +14,49 @@
 .header p {
     color: black;
     font-size: 20px;
-    line-height: 30;
 }
 
 .tabs {
-  display: flex;
-  align-items: center;
-  gap: 30px;
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.search-group {
+    display: flex;
+    background-color: #EFEFEF;
+
 }
 
 .tabs input {
-  width: 250px;
-  padding: 12px;
-  border-radius: 5px;
+    width: 250px;
+    height: 50px;
+    padding: 12px;
+    border-radius: 5px;
+    background-color: #EFEFEF;
+    border: none
 }
 
 .tabs button {
-  width: 50px;
-  height: 50px;
-  background: #373737;
-  color: white;
-  border: none;
-  border-radius: 5px;
+    width: 50px;
+    height: 50px;
+    background: #373737;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
 }
 
 .tabs ul {
-  display: flex;
-  gap: 30px;
-  list-style: none;
-  margin: 0;
-  padding: 0;
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.tabs li:hover {
+    text-shadow: 2px 2px 5px #aaaaaa;
+    cursor: pointer;
 }

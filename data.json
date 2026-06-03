@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Furniture Name 1",
+    "price": 251,
+    "description": "It is a long established fact that a reader will be distracted by the service.",
+    "image": "/img/furniture_1.png"
+  },
+  {
+    "id": 2,
+    "name": "Furniture Name 2",
+    "price": 252,
+    "description": "It is a long established fact that a reader will be distracted by the service.",
+    "image": "/img/furniture_2.png"
+  },
+  {
+    "id": 3,
+    "name": "Furniture Name 3",
+    "price": 253,
+    "description": "It is a long established fact that a reader will be distracted by the service.",
+    "image": "/img/furniture_3.png"
+  },
+  {
+    "id": 4,
+    "name": "Furniture Name 4",
+    "price": 254,
+    "description": "It is a long established fact that a reader will be distracted by the service.",
+    "image": "/img/furniture_4.png"
+  },
+  {
+    "id": 5,
+    "name": "Furniture Name 5",
+    "price": 255,
+    "description": "It is a long established fact that a reader will be distracted by the service.",
+    "image": "/img/furniture_5.png"
+  },
+  {
+    "id": 6,
+    "name": "Furniture Name 6",
+    "price": 256,
+    "description": "It is a long established fact that a reader will be distracted by the service.",
+    "image": "/img/furniture_6.png"
+  },
+  {
+    "id": 7,
+    "name": "Furniture Name 7",
+    "price": 257,
+    "description": "It is a long established fact that a reader will be distracted by the service.",
+    "image": "/img/furniture_7.png"
+  },
+  {
+    "id": 8,
+    "name": "Furniture Name 8",
+    "price": 258,
+    "description": "It is a long established fact that a reader will be distracted by the service.",
+    "image": "/img/furniture_8.png"
+  }
+]
