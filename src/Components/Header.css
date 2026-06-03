@@ -32,7 +32,7 @@
     width: 250px;
     height: 50px;
     padding: 12px;
-    border-radius: 5px;
+    border-radius: 5px 0px 0px 5px;
     background-color: #EFEFEF;
     border: none
 }
